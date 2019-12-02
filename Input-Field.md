@@ -11,7 +11,7 @@ export default class ExampleForm extends Component {
 
   render() {
     const fieldDetails = {
-      Name : {
+      userName : {
         id          : 'name',
         value       : 'XXXX',
         placeholder : 'enter your name',
@@ -57,7 +57,7 @@ export default class ExampleForm extends Component {
     return (
       <div>
         <Form {...props}>
-          <Input {...fieldDetails.email} />
+          <Input {...fieldDetails.userName} />
         </Form>
       </div>
     )
