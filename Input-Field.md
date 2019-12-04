@@ -2,7 +2,7 @@ This page explains how the default Input works and how to implement it. Input pu
 
 ```jsx
 import React, { Component } from 'react'
-import Form, { Input } from '$COMPONENTS'
+import Form, { Input } from 'react-state-form'
 
 export default class ExampleForm extends Component {
   handleEmailChange = (event, field, setField) => {
