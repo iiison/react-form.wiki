@@ -1,4 +1,4 @@
-The Form provides a few basic validation rules by default. You can add custom rules to validate your fields. Please refer to the custom validation rules wiki for more details. Here is how to add validation rules to a field:
+The Form provides a few basic validation rules by default. You can add custom rules to validate your fields. Please refer to the [custom validation rules](https://github.com/iiison/react-form/wiki/Validations#how-to-add-custom-validation-rules) for more details. Here is how to add validation rules to a field:
 
 ```jsx
 <Input validate='email|required|maxLength-50' />
