@@ -58,7 +58,7 @@ export default class ExampleForm extends Component {
     return (
       <div>
         <Form {...props}>
-          <Input {...fieldDetails.email} />
+          <Input {...fieldDetails.fruits} />
         </Form>
       </div>
     )
