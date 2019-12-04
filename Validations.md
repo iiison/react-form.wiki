@@ -23,3 +23,5 @@ Here is the list of rules provided by Form:
 ```jsx
 <Input validate='required|minLength-5' />
 ```
+
+Please create an issue(or a PR) if you want to add more rules.
