@@ -68,7 +68,7 @@ export default class ExampleForm extends Component {
 
 # Props Details:
 
-  ###id[String]:
+  ### id[String]:
   `id` is a required field. This property helps the Form to keep track of the individual field.
 
   ### name[String]:
@@ -92,7 +92,7 @@ export default class ExampleForm extends Component {
   Please check out the example for more details.
 
   ### value[Array or String]:
-  `value` is a required field. It must be an array if `type` is "checkbox" and a string if `type` is "radio".
+  `value` is a required field. It must be an array, if `type` is "checkbox" and a string, if `type` is "radio".
 
   Please note that value(s) must be one of the `id` property of the `options` prop.
 
