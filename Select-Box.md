@@ -1,4 +1,4 @@
-This page explains how the default Select works and how to implement it. Select in Form doesn't use the native select tag to make the Select box. It uses basic divs to make a select box. This helps to make Select more customizable. The Form doesn't provide styles so you can add styles as per your application theme(of course its fully functional 😃). Here is how to use Select:
+This page explains how the default Select works and how to implement it. Select in Form doesn't use the native select tag to make the Select box. It uses basic divs to make a select box. This helps to make Select more customizable. The Form doesn't provide styles so you can add styles as per your application theme(of course it's fully functional 😃). Here is how to use Select:
 
 ```jsx
 import React, { Component } from 'react'
