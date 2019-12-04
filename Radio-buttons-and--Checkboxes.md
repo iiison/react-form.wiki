@@ -2,7 +2,7 @@ This page explains how the default radio and checkbox works and how to implement
 
 ```js
 import React, { Component } from 'react'
-import Form, { Option } from '$COMPONENTS'
+import Form, { Option } from 'react-state-form'
 
 export default class ExampleForm extends Component {
   handleEmailChange = (event, field, setField) => {
