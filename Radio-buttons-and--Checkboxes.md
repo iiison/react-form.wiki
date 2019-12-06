@@ -128,4 +128,4 @@ export default class ExampleForm extends Component {
   `events` is an optional field. Please pass all events(onChange, onFocus, etc.) through this object. Please refer to the example above for more details.
 
   ### customRules[Object]:
-  `customRules` is an optional field. This is used to pass additional validation rules. Check out the example above and custom validation wiki for more details.
+  `customRules` is an optional field. This is used to pass additional validation rules. Check out the example above and [custom validation wiki](https://github.com/iiison/react-form/wiki/Validations#how-to-add-custom-validation-rules) for more details.
