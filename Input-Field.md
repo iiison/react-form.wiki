@@ -29,19 +29,6 @@ export default class ExampleForm extends Component {
         events : {
           onChange : this.handleNameChange
         }
-      },
-      address : {
-        id                  : 'address',
-        type                : 'textarea',
-        placeholder         : 'enter address',
-        label               : 'Enter address',
-        displayName         : 'address',
-        validate            : 'alphaNumeric|minLength-3|maxLength-3',
-        shouldValidateField : false,
-        events              : {
-          onChange : () => console.log('Text area was changed!')
-          onBlur   : () => console.log('Text area was blurred!')
-        }
       }
     }
 
