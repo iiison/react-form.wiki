@@ -66,7 +66,7 @@ export default class ExampleForm extends Component {
   `label` is an optional field. Input adds a `label` tag before the input field. Note that `label` won't be created if the `label` prop is not passed.
 
   ### validate[String]:
-  `validate` is an optional field. Pass pipe(|) operator separated validation rule names in case of multiple rules. Note that `validate` expects only the Form provided rules(please refer to validation wiki for more details). Please pass the custom rules through the `customRules` prop. Here is an example of `validate` prop:
+  `validate` is an optional field. Pass pipe(|) operator separated validation rule names in case of multiple rules. Note that `validate` expects only the Form provided rules(please refer to [validation wiki](https://github.com/iiison/react-form/wiki/Validations) for more details). Please pass the custom rules through the `customRules` prop. Here is an example of `validate` prop:
   ```js
     <Input {...otherProps} validate='required|email|maxLength-10' />
   ```
