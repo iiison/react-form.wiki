@@ -99,7 +99,7 @@ buttonProps = {
   ### classes{Object}:
   `classes` is an optional property. This adds additional classes to the Submit button. Here is the shape of the classes object:
 
-  ```json
+  ```js
   {
     buttonClass,  // This class will be added to button
     contClass     // This class will be added to the button container.
